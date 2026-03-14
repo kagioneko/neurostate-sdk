@@ -1,0 +1,17 @@
+[project]
+name = "neurostate-sdk"
+version = "0.1.0"
+description = "EmiliaLab 外縁系OSS統合SDK — NeuroState / Bias / Cognitive / Memory を一本化"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pydantic>=2.0.0",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/kagioneko/neurostate-sdk"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["neurostate_sdk*"]
